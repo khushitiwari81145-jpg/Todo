@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family:  Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container{
+background: white;
+width: 100%;
+max-width: 500px;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap:10px;
+
+}
+h1{
+    font-size: 25px;
+    color: #333;
+}
+button{
+    border:none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+}
+button:hover{
+    opacity: 0.85;
+}
+.input-section{
+    display: flex;
+    gap:10px;
+    margin-bottom: 20px;
+}
+#task-input{
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+.filter-section{
+    display: flex;
+    gap:8px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+.filter-btn{
+    background: #e2e8f0;
+    color:#333;
+}
+.filter-btn.active{
+    background: #2563eb;
+    color:white;
+}
+#task-list{
+    list-style: none;
+}
+.task-item{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border-radius: 6px;
+}
+.task-item span{
+    flex:1;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+.task-item.completed span{
+text-decoration: line-through;
+    color: gray;
+}
+.delete-btn{
+    background: #dc2626;
+}
+#clear-btn{
+    background: #dc2626;
+    margin-top: 10px;
+}
+#task-count{
+    margin-top: 15px;
+    color: #555;
+}
+body.dark{
+    background: #111827;
+}
+body.dark.container{
+    background: #1f2937;
+    color: white;
+}
+body.dark h1,
+body.dark #task-count{
+    color:white;
+}
+body.dark.task-item{
+    background: #374151;
+    color: white;
+} 
+body.dark #task-input{
+    background: #374151;
+    color: white;
+    border-color: #555;
+}
+body.dark.filter-btn{
+    background: #4b5563;
+    color: white;
+}
+body.dark.filter-btn.active{
+    background: #2563eb;
+}
+
+
+
+
